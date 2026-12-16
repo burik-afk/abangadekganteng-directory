@@ -1,5 +1,415 @@
 [
- {"id":"main","slug":"abangadekganteng","name":"ABANGADEKGANTENG","url":"https://abangadekganteng.my.id/","logo":"","favicon":true,"description":"The main ABANGADEKGANTENG website.","category":"websites","domainType":"my.id","featured":true,"statusId":"unconfirmed","createdAt":"","related":["abangtools","abangmusic"]},
- {"id":"abangmusic","slug":"abangmusic","name":"ABANG MUSIC","url":"https://abangmusic.abangadekganteng.my.id/","logo":"","favicon":true,"description":"Music web app with a player, lyrics, library and poster generator.","category":"entertainment","domainType":"my.id","featured":true,"statusId":"unconfirmed","createdAt":"","related":["abangtools"]},
- {"id":"abangtools","slug":"abangtools","name":"ABANG TOOLS","url":"https://tools.abangadekganteng.my.id/","logo":"","favicon":true,"description":"Online tools that run in your browser.","category":"tools","domainType":"my.id","featured":true,"statusId":"unconfirmed","createdAt":"","related":["abangmusic"]}
+ {
+  "id": "main",
+  "slug": "abangadekganteng",
+  "name": "ABANGADEKGANTENG",
+  "url": "https://abangadekganteng.my.id/",
+  "logo": "",
+  "favicon": true,
+  "description": "The main ABANGADEKGANTENG website.",
+  "category": "websites",
+  "domainType": "my.id",
+  "featured": true,
+  "statusId": "unconfirmed",
+  "createdAt": "",
+  "related": [
+   "abangtools",
+   "abangmusic"
+  ]
+ },
+ {
+  "id": "abangmusic",
+  "slug": "abangmusic",
+  "name": "ABANG MUSIC",
+  "url": "https://abangmusic.abangadekganteng.my.id/",
+  "logo": "",
+  "favicon": true,
+  "description": "Music web app with a player, lyrics, library and poster generator.",
+  "category": "entertainment",
+  "domainType": "my.id",
+  "featured": true,
+  "statusId": "unconfirmed",
+  "createdAt": "",
+  "related": [
+   "abangtools"
+  ]
+ },
+ {
+  "id": "abanguid",
+  "slug": "abanguid",
+  "name": "ABANGUID",
+  "url": "https://abanguid.abangadekganteng.my.id/",
+  "logo": "",
+  "favicon": true,
+  "description": "Description not added yet.",
+  "category": "other",
+  "domainType": "my.id",
+  "featured": false,
+  "statusId": "unconfirmed",
+  "createdAt": "",
+  "related": [
+   "abanguid-web",
+   "abanguid-biz"
+  ]
+ },
+ {
+  "id": "abanguid-web",
+  "slug": "abanguid-web",
+  "name": "ABANGUID",
+  "url": "https://abanguid.abangadekganteng.web.id/",
+  "logo": "",
+  "favicon": true,
+  "description": "Description not added yet.",
+  "category": "other",
+  "domainType": "web.id",
+  "featured": false,
+  "statusId": "unconfirmed",
+  "createdAt": "",
+  "related": [
+   "abanguid",
+   "abanguid-biz"
+  ]
+ },
+ {
+  "id": "abanguid-biz",
+  "slug": "abanguid-biz",
+  "name": "ABANGUID",
+  "url": "https://abanguid.abangadekganteng.biz.id/",
+  "logo": "",
+  "favicon": true,
+  "description": "Description not added yet.",
+  "category": "other",
+  "domainType": "biz.id",
+  "featured": false,
+  "statusId": "unconfirmed",
+  "createdAt": "",
+  "related": [
+   "abanguid",
+   "abanguid-web"
+  ]
+ },
+ {
+  "id": "abangads",
+  "slug": "abangads",
+  "name": "ABANG ADS",
+  "url": "https://abangads.abangadekganteng.my.id/",
+  "logo": "",
+  "favicon": true,
+  "description": "Description not added yet.",
+  "category": "other",
+  "domainType": "my.id",
+  "featured": false,
+  "statusId": "unconfirmed",
+  "createdAt": "",
+  "related": [
+   "abangads-web",
+   "abangads-biz"
+  ]
+ },
+ {
+  "id": "abangads-web",
+  "slug": "abangads-web",
+  "name": "ABANG ADS",
+  "url": "https://abangads.abangadekganteng.web.id/",
+  "logo": "",
+  "favicon": true,
+  "description": "Description not added yet.",
+  "category": "other",
+  "domainType": "web.id",
+  "featured": false,
+  "statusId": "unconfirmed",
+  "createdAt": "",
+  "related": [
+   "abangads",
+   "abangads-biz"
+  ]
+ },
+ {
+  "id": "abangads-biz",
+  "slug": "abangads-biz",
+  "name": "ABANG ADS",
+  "url": "https://abangads.abangadekganteng.biz.id/",
+  "logo": "",
+  "favicon": true,
+  "description": "Description not added yet.",
+  "category": "other",
+  "domainType": "biz.id",
+  "featured": false,
+  "statusId": "unconfirmed",
+  "createdAt": "",
+  "related": [
+   "abangads",
+   "abangads-web"
+  ]
+ },
+ {
+  "id": "abangsite",
+  "slug": "abangsite",
+  "name": "ABANGSITE",
+  "url": "https://abangsite.abangadekganteng.my.id/",
+  "logo": "",
+  "favicon": true,
+  "description": "Description not added yet.",
+  "category": "websites",
+  "domainType": "my.id",
+  "featured": false,
+  "statusId": "unconfirmed",
+  "createdAt": "",
+  "related": [
+   "abangsite-web",
+   "abangsite-biz"
+  ]
+ },
+ {
+  "id": "abangsite-web",
+  "slug": "abangsite-web",
+  "name": "ABANGSITE",
+  "url": "https://abangsite.abangadekganteng.web.id/",
+  "logo": "",
+  "favicon": true,
+  "description": "Description not added yet.",
+  "category": "websites",
+  "domainType": "web.id",
+  "featured": false,
+  "statusId": "unconfirmed",
+  "createdAt": "",
+  "related": [
+   "abangsite",
+   "abangsite-biz"
+  ]
+ },
+ {
+  "id": "abangsite-biz",
+  "slug": "abangsite-biz",
+  "name": "ABANGSITE",
+  "url": "https://abangsite.abangadekganteng.biz.id/",
+  "logo": "",
+  "favicon": true,
+  "description": "Description not added yet.",
+  "category": "websites",
+  "domainType": "biz.id",
+  "featured": false,
+  "statusId": "unconfirmed",
+  "createdAt": "",
+  "related": [
+   "abangsite",
+   "abangsite-web"
+  ]
+ },
+ {
+  "id": "my-digital-space",
+  "slug": "my-digital-space",
+  "name": "My Digital Space",
+  "url": "https://my-digital-space.abangadekganteng.my.id/",
+  "logo": "",
+  "favicon": true,
+  "description": "Description not added yet.",
+  "category": "other",
+  "domainType": "my.id",
+  "featured": false,
+  "statusId": "unconfirmed",
+  "createdAt": "",
+  "related": [
+   "my-digital-space-web",
+   "my-digital-space-biz"
+  ]
+ },
+ {
+  "id": "my-digital-space-web",
+  "slug": "my-digital-space-web",
+  "name": "My Digital Space",
+  "url": "https://my-digital-space.abangadekganteng.web.id/",
+  "logo": "",
+  "favicon": true,
+  "description": "Description not added yet.",
+  "category": "other",
+  "domainType": "web.id",
+  "featured": false,
+  "statusId": "unconfirmed",
+  "createdAt": "",
+  "related": [
+   "my-digital-space",
+   "my-digital-space-biz"
+  ]
+ },
+ {
+  "id": "my-digital-space-biz",
+  "slug": "my-digital-space-biz",
+  "name": "My Digital Space",
+  "url": "https://my-digital-space.abangadekganteng.biz.id/",
+  "logo": "",
+  "favicon": true,
+  "description": "Description not added yet.",
+  "category": "other",
+  "domainType": "biz.id",
+  "featured": false,
+  "statusId": "unconfirmed",
+  "createdAt": "",
+  "related": [
+   "my-digital-space",
+   "my-digital-space-web"
+  ]
+ },
+ {
+  "id": "social-media",
+  "slug": "social-media",
+  "name": "Social Media",
+  "url": "https://social-media.abangadekganteng.my.id/",
+  "logo": "",
+  "favicon": true,
+  "description": "Description not added yet.",
+  "category": "other",
+  "domainType": "my.id",
+  "featured": false,
+  "statusId": "unconfirmed",
+  "createdAt": "",
+  "related": [
+   "social-media-web",
+   "social-media-biz"
+  ]
+ },
+ {
+  "id": "social-media-web",
+  "slug": "social-media-web",
+  "name": "Social Media",
+  "url": "https://social-media.abangadekganteng.web.id/",
+  "logo": "",
+  "favicon": true,
+  "description": "Description not added yet.",
+  "category": "other",
+  "domainType": "web.id",
+  "featured": false,
+  "statusId": "unconfirmed",
+  "createdAt": "",
+  "related": [
+   "social-media",
+   "social-media-biz"
+  ]
+ },
+ {
+  "id": "social-media-biz",
+  "slug": "social-media-biz",
+  "name": "Social Media",
+  "url": "https://social-media.abangadekganteng.biz.id/",
+  "logo": "",
+  "favicon": true,
+  "description": "Description not added yet.",
+  "category": "other",
+  "domainType": "biz.id",
+  "featured": false,
+  "statusId": "unconfirmed",
+  "createdAt": "",
+  "related": [
+   "social-media",
+   "social-media-web"
+  ]
+ },
+ {
+  "id": "abangtools",
+  "slug": "abangtools",
+  "name": "ABANG TOOLS",
+  "url": "https://abangtools.abangadekganteng.my.id/",
+  "logo": "",
+  "favicon": true,
+  "description": "Online tools that run in your browser.",
+  "category": "tools",
+  "domainType": "my.id",
+  "featured": true,
+  "statusId": "unconfirmed",
+  "createdAt": "",
+  "related": [
+   "abangtools-web",
+   "abangtools-biz"
+  ]
+ },
+ {
+  "id": "abangtools-web",
+  "slug": "abangtools-web",
+  "name": "ABANG TOOLS",
+  "url": "https://abangtools.abangadekganteng.web.id/",
+  "logo": "",
+  "favicon": true,
+  "description": "Online tools that run in your browser.",
+  "category": "tools",
+  "domainType": "web.id",
+  "featured": false,
+  "statusId": "unconfirmed",
+  "createdAt": "",
+  "related": [
+   "abangtools",
+   "abangtools-biz"
+  ]
+ },
+ {
+  "id": "abangtools-biz",
+  "slug": "abangtools-biz",
+  "name": "ABANG TOOLS",
+  "url": "https://abangtools.abangadekganteng.biz.id/",
+  "logo": "",
+  "favicon": true,
+  "description": "Online tools that run in your browser.",
+  "category": "tools",
+  "domainType": "biz.id",
+  "featured": false,
+  "statusId": "unconfirmed",
+  "createdAt": "",
+  "related": [
+   "abangtools",
+   "abangtools-web"
+  ]
+ },
+ {
+  "id": "abangshortlink",
+  "slug": "abangshortlink",
+  "name": "ABANG SHORTLINK",
+  "url": "https://abangshortlink.abangadekganteng.my.id/",
+  "logo": "",
+  "favicon": true,
+  "description": "Description not added yet.",
+  "category": "services",
+  "domainType": "my.id",
+  "featured": false,
+  "statusId": "unconfirmed",
+  "createdAt": "",
+  "related": [
+   "abangshortlink-web",
+   "abangshortlink-biz"
+  ]
+ },
+ {
+  "id": "abangshortlink-web",
+  "slug": "abangshortlink-web",
+  "name": "ABANG SHORTLINK",
+  "url": "https://abangshortlink.abangadekganteng.web.id/",
+  "logo": "",
+  "favicon": true,
+  "description": "Description not added yet.",
+  "category": "services",
+  "domainType": "web.id",
+  "featured": false,
+  "statusId": "unconfirmed",
+  "createdAt": "",
+  "related": [
+   "abangshortlink",
+   "abangshortlink-biz"
+  ]
+ },
+ {
+  "id": "abangshortlink-biz",
+  "slug": "abangshortlink-biz",
+  "name": "ABANG SHORTLINK",
+  "url": "https://abangshortlink.abangadekganteng.biz.id/",
+  "logo": "",
+  "favicon": true,
+  "description": "Description not added yet.",
+  "category": "services",
+  "domainType": "biz.id",
+  "featured": false,
+  "statusId": "unconfirmed",
+  "createdAt": "",
+  "related": [
+   "abangshortlink",
+   "abangshortlink-web"
+  ]
+ }
 ]

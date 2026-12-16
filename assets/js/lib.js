@@ -12,9 +12,11 @@ export function load(d){
   return{sites,errors};
 }
 export const logo=w=>`<img class="logo" src="/assets/images/fallback.svg" data-try="${esc([w.logo,w.favicon&&new URL(w.url).origin+'/favicon.ico'].filter(Boolean).join('|'))}" alt="Logo ${esc(w.name)}" width="48" height="48" loading="lazy">`;
-export const visit=w=>`<a class="btn" href="${esc(w.url)}" target="_blank" rel="noopener noreferrer">Visit Website</a>`;
-export const meta=w=>`<p class="meta"><span>${esc(w.categoryName)}</span><span>${esc(w.domainLabel)}</span><span class="st ${esc(w.statusId)}" title="Set manually by the owner">${esc(w.statusLabel)}</span></p>`;
-export const card=w=>`<article class="card"><div class="head">${logo(w)}<div><h3>${esc(w.name)}</h3><p class="host">${esc(w.host)}</p></div></div><p>${esc(w.description)}</p>${meta(w)}<div class="actions"><a class="btn ghost" href="/website/${w.slug}/">Detail</a>${visit(w)}</div></article>`;
+export const visit=w=>`<a class="btn" href="${esc(w.url)}" target="_blank" rel="noopener noreferrer" aria-label="Visit Website: ${esc(w.name)}, ${esc(w.host)}">Visit Website</a>`;
+const root='.abangadekganteng.my.id';
+export const host=w=>{const h=esc(w.host);return h.endsWith(root)?`<b>${h.slice(0,-root.length)}</b>${root}`:`<b>${h}</b>`};
+export const meta=w=>`<p class="meta">${esc(w.categoryName)}, ${esc(w.domainLabel)}. <span class="st ${esc(w.statusId)}">Status: ${esc(w.statusLabel)}</span></p>`;
+export const card=w=>`<article class="card">${logo(w)}<div><h3>${esc(w.name)}</h3><p class="host">${host(w)}</p><p>${esc(w.description)}</p>${meta(w)}</div><div class="actions">${visit(w)}<a class="btn ghost" href="/website/${w.slug}/" aria-label="Detail: ${esc(w.name)}, ${esc(w.host)}">Detail</a></div></article>`;
 export function pick(sites,{q='',cat='',dom='',sort='newest'}={}){
   const n=q.trim().toLowerCase(),az=(a,b)=>a.name.localeCompare(b.name);
   const by={az,za:(a,b)=>az(b,a),newest:(a,b)=>(b.createdAt||'').localeCompare(a.createdAt||'')||az(a,b),featured:(a,b)=>!!b.featured-!!a.featured||az(a,b)};
