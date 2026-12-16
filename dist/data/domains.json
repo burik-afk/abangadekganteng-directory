@@ -1,0 +1,14 @@
+[
+ {
+  "id": "my.id",
+  "label": ".my.id"
+ },
+ {
+  "id": "web.id",
+  "label": ".web.id"
+ },
+ {
+  "id": "biz.id",
+  "label": ".biz.id"
+ }
+]

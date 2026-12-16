@@ -1,0 +1,5 @@
+[
+ {"id":"main","slug":"abangadekganteng","name":"ABANGADEKGANTENG","url":"https://abangadekganteng.my.id/","logo":"","favicon":true,"description":"The main ABANGADEKGANTENG website.","category":"websites","domainType":"my.id","featured":true,"statusId":"unconfirmed","createdAt":"","related":["abangtools","abangmusic"]},
+ {"id":"abangmusic","slug":"abangmusic","name":"ABANG MUSIC","url":"https://abangmusic.abangadekganteng.my.id/","logo":"","favicon":true,"description":"Music web app with a player, lyrics, library and poster generator.","category":"entertainment","domainType":"my.id","featured":true,"statusId":"unconfirmed","createdAt":"","related":["abangtools"]},
+ {"id":"abangtools","slug":"abangtools","name":"ABANG TOOLS","url":"https://tools.abangadekganteng.my.id/","logo":"","favicon":true,"description":"Online tools that run in your browser.","category":"tools","domainType":"my.id","featured":true,"statusId":"unconfirmed","createdAt":"","related":["abangmusic"]}
+]

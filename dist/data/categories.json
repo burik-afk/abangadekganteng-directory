@@ -1,0 +1,26 @@
+[
+ {
+  "id": "websites",
+  "name": "Websites"
+ },
+ {
+  "id": "tools",
+  "name": "Tools & Utilities"
+ },
+ {
+  "id": "entertainment",
+  "name": "Entertainment"
+ },
+ {
+  "id": "services",
+  "name": "Services"
+ },
+ {
+  "id": "experiments",
+  "name": "Experiments"
+ },
+ {
+  "id": "other",
+  "name": "Other"
+ }
+]

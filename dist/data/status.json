@@ -1,0 +1,22 @@
+[
+ {
+  "id": "operational",
+  "label": "Operational"
+ },
+ {
+  "id": "maintenance",
+  "label": "Maintenance"
+ },
+ {
+  "id": "unavailable",
+  "label": "Unavailable"
+ },
+ {
+  "id": "coming-soon",
+  "label": "Coming Soon"
+ },
+ {
+  "id": "unconfirmed",
+  "label": "Not confirmed"
+ }
+]
